@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e72ec&height=200&section=header&text=Welcome%20to%20Arnab's%20GitHub!&fontColor=ffffff&fontSize=30&fontAlign=50&fontAlignY=40"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e72ec&height=200&section=header&text=Welcome%20to%20Kshitij's%20GitHub!&fontColor=ffffff&fontSize=30&fontAlign=50&fontAlignY=40"/>
 </p>
 
 <!-- Portfolio and View Count -->
@@ -15,18 +15,18 @@
 
 ---
 
-## 🙋‍♂️ About Me <a href="https://grevelops.co" target="_blank"><strong>🌐 Visit My Portfolio Website</strong></a>  
-
+## 🙋‍♂️ About Me
 - 🎓 B.Tech in Artificial Intelligence And Data Science, **S.B. Jain Nagpur (Class of 2025)**
-- ☁️ Exploring **Generative AI & React.js** tools and best practices
+- ☁️ Exploring **Transformer Architecture & Designing Machine Learning Systems** tools and best practices
+- ☁️ Design Data-intensive Application
 - 📬 Available for freelance/contract work — DM me!
 
 ---
 
-## 🎯 2025 Goals
+## 🎯 2026 Goals
 
-- ✅ Learn Web-Development and Working on End-End Project with AI-integration.  
-- 🤖 Learn Generative AI thoroughly and build a few projects using it
+- ✅ Learn Web-Development and Working on End-End Project with ML / AI-integration.  
+- 🤖 Learn System design Machine Learning Architecture and build a few projects using it
 - 🌱 Start contributing to **open-source**
 
 ---
@@ -70,7 +70,7 @@
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-blue?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Turborepo](https://img.shields.io/badge/Turborepo-000000?style=for-the-badge&logo=turbo&logoColor=white)
 
-### GenAI
+### ML/AI & GenAI
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-101010?style=for-the-badge&logo=graph&logoColor=white)
 ![Groq Cloud](https://img.shields.io/badge/Groq%20Cloud-FF6B00?style=for-the-badge&logo=groq&logoColor=white)
